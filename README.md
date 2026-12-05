@@ -6,14 +6,14 @@
 <picture>
   <source media="(max-width: 899px)" srcset="https://raw.githubusercontent.com/runME/runME/main/assets/hero-narrow-dark.svg">
   <source media="(max-width: 1199px)" srcset="https://raw.githubusercontent.com/runME/runME/main/assets/hero-medium-dark.svg">
-  <img src="https://raw.githubusercontent.com/runME/runME/main/assets/hero-wide-dark.svg" alt="runME · Stay hungry, Stay foolish. · Gotta star ’em all · In AI we trust" width="100%">
+  <img src="https://raw.githubusercontent.com/runME/runME/main/assets/hero-wide-dark.svg" alt="runME · Stay hungry, Stay foolish. · Professional stargazer · 梭哈AI" width="100%">
 </picture>
 </a>
 <a href="https://raw.githubusercontent.com/runME/runME/main/assets/hero-wide-light.svg#gh-light-mode-only">
 <picture>
   <source media="(max-width: 899px)" srcset="https://raw.githubusercontent.com/runME/runME/main/assets/hero-narrow-light.svg">
   <source media="(max-width: 1199px)" srcset="https://raw.githubusercontent.com/runME/runME/main/assets/hero-medium-light.svg">
-  <img src="https://raw.githubusercontent.com/runME/runME/main/assets/hero-wide-light.svg" alt="runME · Stay hungry, Stay foolish. · Gotta star ’em all · In AI we trust" width="100%">
+  <img src="https://raw.githubusercontent.com/runME/runME/main/assets/hero-wide-light.svg" alt="runME · Stay hungry, Stay foolish. · Professional stargazer · 梭哈AI" width="100%">
 </picture>
 </a>
 

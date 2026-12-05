@@ -47,8 +47,8 @@ BLINK = ("<style>@keyframes b{0%,55%{opacity:1}56%,100%{opacity:0}}"
          ".c{animation:b 1.1s steps(1) infinite}"
          "@media (prefers-reduced-motion:reduce){.c{animation:none}}</style>")
 
-IDENTITY = "Gotta star ’em all"
-BELIEF = "In AI we trust"
+IDENTITY = "Professional stargazer"
+BELIEF = "梭哈AI"
 MOTTO = "Stay hungry, Stay foolish."
 
 YEARLY = {}   # year -> Counter(family -> stars)
