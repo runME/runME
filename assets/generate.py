@@ -47,9 +47,8 @@ BLINK = ("<style>@keyframes b{0%,55%{opacity:1}56%,100%{opacity:0}}"
          ".c{animation:b 1.1s steps(1) infinite}"
          "@media (prefers-reduced-motion:reduce){.c{animation:none}}</style>")
 
-IDENTITY = "好奇了十二年 · 收集有趣的项目"
-BELIEF_LEAD = "相信 "
-BELIEF = "AI 会让一切更好"
+IDENTITY = "Gotta star ’em all"
+BELIEF = "In AI we trust"
 MOTTO = "Stay hungry, Stay foolish."
 
 YEARLY = {}   # year -> Counter(family -> stars)
@@ -206,7 +205,7 @@ def segments(values, scale):
 # ---------- hero ------------------------------------------------------------------
 
 def hero(t, size):
-    title = f"runME · {MOTTO} · {IDENTITY} · {BELIEF_LEAD}{BELIEF}"
+    title = f"runME · {MOTTO} · {IDENTITY} · {BELIEF}"
     out = [BLINK]
 
     def card(w, h):
@@ -223,10 +222,9 @@ def hero(t, size):
         highlight = (f'<tspan fill="{t["accent"]}" font-weight="600">{esc(BELIEF)}</tspan>')
         if one_line:
             return (f'<text x="{pad}" y="{y}" font-size="{font}" fill="{t["muted"]}">{esc(IDENTITY)} · '
-                    f'{esc(BELIEF_LEAD)}{highlight}</text>')
+                    f'{highlight}</text>')
         return (text(pad, y, IDENTITY, font, t["muted"])
-                + f'<text x="{pad}" y="{y + 22}" font-size="{font}" fill="{t["muted"]}">{esc(BELIEF_LEAD)}'
-                  f'{highlight}</text>')
+                + f'<text x="{pad}" y="{y + 22}" font-size="{font}">{highlight}</text>')
 
     def years(x0, x1, y, font):
         return (text(x0, y, "2014", font, t["muted"], family=MONO)
@@ -310,13 +308,13 @@ def chronicle_columns(t, w, h, pad, x0, x1, ytop, ybase, bw, small, big, bracket
     by = ybase + bracket_dy
     out.append(f'<path d="M{a:.1f},{by} v6 H{b:.1f} v-6" fill="none" stroke="{t["accent"]}" stroke-width="1.5" stroke-linecap="round"/>')
     out.append(f'<text x="{(a + b) / 2:.1f}" y="{by + 24}" font-size="{small}" text-anchor="middle" fill="{t["fg"]}" font-weight="600">'
-               f'{share}%<tspan fill="{t["muted"]}" font-weight="400"> 的 Star 收在这三年</tspan></text>')
+               f'{share}%<tspan fill="{t["muted"]}" font-weight="400"> of all stars</tspan></text>')
     return out
 
 
 def chronicle(t, size):
     total = sum(TOTALS)
-    title = f"{total} 颗 Star 按年份与语言的分布，2014–2026"
+    title = f"{total} stars by year and language, 2014–2026"
     if size == "wide":
         return svg(880, 372, title, "".join(chronicle_columns(t, 880, 372, 24, 52, 856, 104, 300, 36, 13, 12.5, 36)))
     if size == "medium":
