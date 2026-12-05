@@ -47,7 +47,9 @@ BLINK = ("<style>@keyframes b{0%,55%{opacity:1}56%,100%{opacity:0}}"
          ".c{animation:b 1.1s steps(1) infinite}"
          "@media (prefers-reduced-motion:reduce){.c{animation:none}}</style>")
 
-IDENTITY = "计算机学院苦行僧 · 好奇了十二年"
+IDENTITY = "好奇了十二年 · 收集有趣的项目"
+BELIEF_LEAD = "相信 "
+BELIEF = "AI 会让一切更好"
 MOTTO = "Stay hungry, Stay foolish."
 
 YEARLY = {}   # year -> Counter(family -> stars)
@@ -204,7 +206,7 @@ def segments(values, scale):
 # ---------- hero ------------------------------------------------------------------
 
 def hero(t, size):
-    title = f"runME · {MOTTO} · {IDENTITY} · 正在造「试航」"
+    title = f"runME · {MOTTO} · {IDENTITY} · {BELIEF_LEAD}{BELIEF}"
     out = [BLINK]
 
     def card(w, h):
@@ -218,12 +220,13 @@ def hero(t, size):
                 f'height="{round(font * 0.81)}" rx="2" fill="{t["accent"]}"/>')
 
     def identity(pad, y, font, one_line):
+        highlight = (f'<tspan fill="{t["accent"]}" font-weight="600">{esc(BELIEF)}</tspan>')
         if one_line:
-            return (f'<text x="{pad}" y="{y}" font-size="{font}" fill="{t["muted"]}">{esc(IDENTITY)} · 正在造'
-                    f'<tspan fill="{t["accent"]}" font-weight="600">「试航」</tspan></text>')
+            return (f'<text x="{pad}" y="{y}" font-size="{font}" fill="{t["muted"]}">{esc(IDENTITY)} · '
+                    f'{esc(BELIEF_LEAD)}{highlight}</text>')
         return (text(pad, y, IDENTITY, font, t["muted"])
-                + f'<text x="{pad}" y="{y + 22}" font-size="{font}" fill="{t["muted"]}">正在造一条船'
-                  f'<tspan fill="{t["accent"]}" font-weight="600">「试航」</tspan></text>')
+                + f'<text x="{pad}" y="{y + 22}" font-size="{font}" fill="{t["muted"]}">{esc(BELIEF_LEAD)}'
+                  f'{highlight}</text>')
 
     def years(x0, x1, y, font):
         return (text(x0, y, "2014", font, t["muted"], family=MONO)
